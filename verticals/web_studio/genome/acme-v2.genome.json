@@ -1,0 +1,132 @@
+{
+  "id": "acme-v2",
+  "seed": 1020392422,
+  "createdAt": "deterministic-from-seed",
+  "hue": 210,
+  "harmony": "split-complement",
+  "accentHue": 60,
+  "chroma": 0.181,
+  "dark": false,
+  "typeRatio": "augmented-fourth",
+  "typeScale": 1.414,
+  "displayFace": "\"SF Mono\", Menlo, Consolas, monospace",
+  "monoStack": "\"SF Mono\", \"DejaVu Sans Mono\", Menlo, Consolas, monospace",
+  "bodyStack": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif",
+  "assets": {
+    "grid": {
+      "id": "grid-odd-7",
+      "name": "Odd 7-col",
+      "mood_tags": [
+        "дерзкий",
+        "технологичный"
+      ],
+      "dimensions": {
+        "columns": "7",
+        "symmetry": "asymmetric",
+        "density": "high"
+      },
+      "best_for_industries": [
+        "медиа",
+        "стартапы"
+      ],
+      "note": "нечётные колонки — нестандартный ритм"
+    },
+    "button": {
+      "id": "btn-brutal-block",
+      "name": "Brutal Block",
+      "mood_tags": [
+        "дерзкий"
+      ],
+      "dimensions": {
+        "shape": "sharp",
+        "fill": "solid",
+        "interaction": "press-down"
+      },
+      "best_for_industries": [
+        "медиа",
+        "ивенты"
+      ],
+      "avoid_for_industries": [
+        "финансы"
+      ],
+      "note": "плита, вдавливается при нажатии"
+    },
+    "icons": {
+      "id": "ico-handdrawn",
+      "name": "Handdrawn",
+      "mood_tags": [
+        "дружелюбный",
+        "игривый"
+      ],
+      "dimensions": {
+        "weight": "medium",
+        "style": "sketch"
+      },
+      "best_for_industries": [
+        "кафе",
+        "детские"
+      ],
+      "note": "рисованные от руки"
+    },
+    "illustration": {
+      "id": "ill-geometric-flat",
+      "name": "Geometric Flat",
+      "mood_tags": [
+        "современный",
+        "технологичный"
+      ],
+      "dimensions": {
+        "technique": "flat",
+        "complexity": "low"
+      },
+      "best_for_industries": [
+        "saas",
+        "стартапы"
+      ],
+      "note": "плоская геометрия"
+    },
+    "animation": {
+      "id": "anim-spring-bounce",
+      "name": "Spring Bounce",
+      "mood_tags": [
+        "игривый",
+        "дружелюбный"
+      ],
+      "dimensions": {
+        "personality": "bouncy",
+        "intensity": "high"
+      },
+      "best_for_industries": [
+        "кафе",
+        "детские"
+      ],
+      "note": "пружинный отскок"
+    }
+  },
+  "tokens": {
+    "--dna-hue": "210",
+    "--dna-bg": "oklch(0.98 0.011 210)",
+    "--dna-panel": "oklch(0.95 0.009 210)",
+    "--dna-ink": "oklch(0.16 0.007 210)",
+    "--dna-brand": "oklch(0.50 0.163 210)",
+    "--dna-brand-soft": "color-mix(in oklch, var(--dna-brand) 14%, var(--dna-bg))",
+    "--dna-accent": "oklch(0.62 0.231 60)",
+    "--dna-on-accent": "oklch(0.99 0.01 60)",
+    "--dna-line": "color-mix(in oklch, var(--dna-ink) 18%, transparent)",
+    "--dna-muted": "color-mix(in oklch, var(--dna-ink) 58%, transparent)",
+    "--dna-grid-cols": "7",
+    "--dna-radius": "0px",
+    "--dna-motion-curve": "cubic-bezier(.34,1.56,.64,1)",
+    "--dna-motion-dur": "0.5s",
+    "--dna-type-base": "16px",
+    "--dna-type-ratio": "1.414"
+  },
+  "hex": {
+    "bg": "#f2fcfe",
+    "panel": "#eaf2f3",
+    "ink": "#0a0e0f",
+    "brand": "#007896",
+    "accent": "#e35100",
+    "onAccent": "#fffaf5"
+  }
+}

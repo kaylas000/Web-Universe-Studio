@@ -35,6 +35,7 @@ const COMMANDS = {
   contract: { script: "scripts/contract.mjs", desc: "контракт студии: закон ↔ коды ↔ приёмы (audit/check/export)" },
   skills: { script: "scripts/upgrade_skills.mjs", desc: "приёмы студий: собрать/проверить исполнимую часть (--check)" },
   shots: { script: "scripts/render_reference_screenshots.mjs", desc: "снимки дизайнов из референсов (--check)" },
+  genome: { script: "scripts/render_genome_gallery.mjs", desc: "новые ДНК-дизайны из Design Variance Engine (--project=имя | --count=N | --check)" },
 };
 
 function help() {

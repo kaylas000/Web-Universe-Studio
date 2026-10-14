@@ -1,0 +1,131 @@
+{
+  "id": "dna-04",
+  "seed": 2648840841,
+  "createdAt": "deterministic-from-seed",
+  "hue": 1,
+  "harmony": "analogous",
+  "accentHue": 337,
+  "chroma": 0.123,
+  "dark": true,
+  "typeRatio": "perfect-fourth",
+  "typeScale": 1.333,
+  "displayFace": "\"SF Mono\", Menlo, Consolas, monospace",
+  "monoStack": "\"SF Mono\", \"DejaVu Sans Mono\", Menlo, Consolas, monospace",
+  "bodyStack": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif",
+  "assets": {
+    "grid": {
+      "id": "grid-asym-editorial",
+      "name": "Asymmetric Editorial",
+      "mood_tags": [
+        "минималистичный",
+        "премиальный"
+      ],
+      "dimensions": {
+        "columns": "12",
+        "symmetry": "asymmetric",
+        "density": "low"
+      },
+      "best_for_industries": [
+        "мода",
+        "издательство"
+      ],
+      "note": "ломаная редакторская сетка"
+    },
+    "button": {
+      "id": "btn-brutal-block",
+      "name": "Brutal Block",
+      "mood_tags": [
+        "дерзкий"
+      ],
+      "dimensions": {
+        "shape": "sharp",
+        "fill": "solid",
+        "interaction": "press-down"
+      },
+      "best_for_industries": [
+        "медиа",
+        "ивенты"
+      ],
+      "avoid_for_industries": [
+        "финансы"
+      ],
+      "note": "плита, вдавливается при нажатии"
+    },
+    "icons": {
+      "id": "ico-handdrawn",
+      "name": "Handdrawn",
+      "mood_tags": [
+        "дружелюбный",
+        "игривый"
+      ],
+      "dimensions": {
+        "weight": "medium",
+        "style": "sketch"
+      },
+      "best_for_industries": [
+        "кафе",
+        "детские"
+      ],
+      "note": "рисованные от руки"
+    },
+    "illustration": {
+      "id": "ill-organic-handdrawn",
+      "name": "Organic Handdrawn",
+      "mood_tags": [
+        "дружелюбный",
+        "спокойный"
+      ],
+      "dimensions": {
+        "technique": "handdrawn",
+        "complexity": "medium"
+      },
+      "best_for_industries": [
+        "wellness",
+        "кафе"
+      ],
+      "note": "живые органичные формы"
+    },
+    "animation": {
+      "id": "anim-heavy-drag",
+      "name": "Heavy Drag",
+      "mood_tags": [
+        "дерзкий"
+      ],
+      "dimensions": {
+        "personality": "heavy",
+        "intensity": "high"
+      },
+      "best_for_industries": [
+        "медиа",
+        "ивенты"
+      ],
+      "note": "тяжёлый ход с инерцией"
+    }
+  },
+  "tokens": {
+    "--dna-hue": "1",
+    "--dna-bg": "oklch(0.17 0.007 1)",
+    "--dna-panel": "oklch(0.23 0.006 1)",
+    "--dna-ink": "oklch(0.97 0.005 1)",
+    "--dna-brand": "oklch(0.72 0.129 1)",
+    "--dna-brand-soft": "color-mix(in oklch, var(--dna-brand) 14%, var(--dna-bg))",
+    "--dna-accent": "oklch(0.80 0.173 337)",
+    "--dna-on-accent": "oklch(0.20 0.01 337)",
+    "--dna-line": "color-mix(in oklch, var(--dna-ink) 18%, transparent)",
+    "--dna-muted": "color-mix(in oklch, var(--dna-ink) 58%, transparent)",
+    "--dna-grid-cols": "12",
+    "--dna-radius": "0px",
+    "--dna-motion-curve": "cubic-bezier(.7,0,.3,1)",
+    "--dna-motion-dur": "0.9s",
+    "--dna-type-base": "16px",
+    "--dna-type-ratio": "1.333"
+  },
+  "hex": {
+    "bg": "#120e0f",
+    "panel": "#201c1d",
+    "ink": "#f8f4f5",
+    "brand": "#e680a0",
+    "accent": "#ff8fe6",
+    "onAccent": "#191418"
+  }
+}

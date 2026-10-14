@@ -3,7 +3,7 @@
 ## Порядок чтения (обязателен)
 
 1. CONSTITUTION.md — закон цеха (К-01…К-26).
-2. references/INDEX.md — что есть в архиве.
+2. references/INDEX.md — что есть в архиве; genome/gallery.html — новые ДНК-дизайны студии (собственные, не чужие референсы).
 3. skills/SKILL-INDEX.md — какими приёмами работаем (SK-01…SK-22).
 4. motion/RECIPES.md + easing-curves.json — как двигается.
 5. anti-slop/BANNED.md + QUOTAS.md — чего нельзя и сколько можно.

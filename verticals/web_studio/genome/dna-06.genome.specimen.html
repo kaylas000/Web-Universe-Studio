@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dna-06 · новый дизайн из ДНК</title>
+<style>
+/* ДНК dna-06 · seed 2615285603 · гармония split-complement · типографика major-third (1.25) · тёмная=false
+   активы: grid-asym-editorial / btn-outline-round / ico-outline-thin / ill-geometric-flat / anim-spring-bounce */
+:root{--dna-hue:39;--dna-bg:oklch(0.98 0.014 39);--dna-panel:oklch(0.95 0.011 39);--dna-ink:oklch(0.16 0.009 39);--dna-brand:oklch(0.50 0.206 39);--dna-brand-soft:color-mix(in oklch, var(--dna-brand) 14%, var(--dna-bg));--dna-accent:oklch(0.62 0.279 249);--dna-on-accent:oklch(0.99 0.01 249);--dna-line:color-mix(in oklch, var(--dna-ink) 18%, transparent);--dna-muted:color-mix(in oklch, var(--dna-ink) 58%, transparent);--dna-grid-cols:12;--dna-radius:999px;--dna-motion-curve:cubic-bezier(.34,1.56,.64,1);--dna-motion-dur:0.5s;--dna-type-base:16px;--dna-type-ratio:1.25}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--dna-bg);color:var(--dna-ink);font:calc(var(--dna-type-base) * 1.000)/1.55 var(--dna-body-stack)}
+.wrap{width:min(1440px,100% - 96px);margin:0 auto}
+.kicker{font-family:var(--dna-mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--dna-muted)}
+h1{font-family:"SF Mono", Menlo, Consolas, monospace;font-size:calc(var(--dna-type-base) * 2.441);line-height:1.02;letter-spacing:-.02em;margin:.25em 0 .3em}
+h2{font-size:calc(var(--dna-type-base) * 1.563);line-height:1.15;margin:0 0 .4em}
+p{margin:.4em 0;color:var(--dna-muted);max-width:62ch}
+.dna-bar{display:flex;gap:14px;align-items:center;padding:10px 0;border-bottom:1px solid var(--dna-line);font-family:var(--dna-mono);font-size:12px;color:var(--dna-muted)}
+.dna-chip{padding:3px 10px;border:1px solid var(--dna-line);border-radius:999px;background:var(--dna-panel)}
+.hero{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;padding:72px 0 56px;align-items:center}
+.btn{display:inline-block;padding:14px 26px;font-weight:650;font-size:15px;border-radius:var(--dna-radius);
+  background:var(--dna-accent);color:var(--dna-on-accent);text-decoration:none;cursor:pointer;border:0;
+  transition:transform var(--dna-motion-dur) var(--dna-motion-curve), box-shadow var(--dna-motion-dur) var(--dna-motion-curve);
+  background:transparent;color:var(--dna-brand);border:1.5px solid var(--dna-brand);}
+.btn:hover{transform:translateY(-3px) scale(1.02)}
+.btn.ghost{background:var(--dna-brand-soft);color:var(--dna-brand);box-shadow:none;border:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding:36px 0 8px}
+.card{background:var(--dna-panel);border:1px solid var(--dna-line);border-radius:calc(var(--dna-radius) + 4px);padding:22px;
+  transition:transform var(--dna-motion-dur) var(--dna-motion-curve)}
+.card:hover{transform:translateY(-6px)}
+.card .ill{height:120px;display:flex;align-items:end;overflow:hidden;border-bottom:1px dashed var(--dna-line);margin:-22px -22px 16px;padding:14px 22px 0;background:var(--dna-brand-soft)}
+.row{display:flex;gap:18px;align-items:center}
+.swatches{display:flex;gap:10px;margin:18px 0 6px}
+.sw{width:52px;height:52px;border-radius:10px;border:1px solid var(--dna-line)}
+footer.gene{margin-top:64px;border-top:1px solid var(--dna-line);padding:22px 0 40px;font-family:var(--dna-mono);font-size:12px;color:var(--dna-muted);display:flex;flex-wrap:wrap;gap:16px}
+@media (prefers-reduced-motion: reduce){.btn,.card{transition:none}.btn:hover,.card:hover{transform:none}}
+</style></head>
+<body>
+<div class="wrap">
+  <div class="dna-bar"><b style="color:var(--dna-brand)">DNA·dna-06</b>
+    <span class="dna-chip">hue 39° split-complement</span>
+    <span class="dna-chip">Asymmetric Editorial · 12 col</span>
+    <span class="dna-chip">Outline Round</span>
+    <span class="dna-chip">Spring Bounce</span>
+    <span class="dna-chip">type major-third</span>
+  </div>
+  <header class="hero">
+    <div>
+      <div class="kicker">современный · технологичный</div>
+      <h1>Дизайн собран<br>из генотипа,<br>не из шаблона.</h1>
+      <p>Эта страница целиком выведена из одного числа — seed проекта. Цвет — гармония «split-complement» от тона 39°,
+      ритм — 12 колонок, движение — пружинный отскок, форма кнопок — обводка заполняется на hover.</p>
+      <div class="row" style="margin-top:26px">
+        <a class="btn">Основное действие</a>
+        <a class="btn ghost">Второе · Outline Thin</a>
+      </div>
+    </div>
+    <div>
+      <div class="card"><div class="ill"><svg viewBox="0 0 108 96" width="100%" height="auto" aria-hidden="true"><circle cx="40" cy="34" r="22" fill="var(--dna-brand)"/><rect x="60" y="48" width="34" height="34" fill="var(--dna-accent)"/></svg></div>
+        <h2>Иллюстрация</h2><p>плоская геометрия</p></div>
+      <div class="swatches">
+        <span class="sw" style="background:var(--dna-brand)" title="--dna-brand"></span>
+        <span class="sw" style="background:var(--dna-accent)" title="--dna-accent"></span>
+        <span class="sw" style="background:var(--dna-panel);border-color:var(--dna-ink)" title="--dna-panel"></span>
+      </div>
+    </div>
+    <div>
+      <div class="card"><div class="ill"><svg viewBox="0 0 108 96" width="100%" height="auto" aria-hidden="true"><circle cx="40" cy="40" r="22" fill="var(--dna-brand)"/><rect x="60" y="52" width="34" height="34" fill="var(--dna-accent)"/></svg></div>
+        <h2>Иконки</h2>
+        <div class="row"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="var(--dna-brand)" stroke-width="1.2"/><path d="M8 12h8M12 8v8" stroke="var(--dna-brand)" stroke-width="1.2"/></svg> <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="var(--dna-accent)" stroke-width="1.2"/><path d="M8 12h8M12 8v8" stroke="var(--dna-accent)" stroke-width="1.2"/></svg> <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="var(--dna-muted)" stroke-width="1.2"/><path d="M8 12h8M12 8v8" stroke="var(--dna-muted)" stroke-width="1.2"/></svg></div>
+        <p>волосная линия 1px</p></div>
+    </div>
+  </header>
+  <section>
+    <div class="kicker">Сетка Asymmetric Editorial · плотность low</div>
+    <div class="cards">
+      <article class="card"><div class="ill"><svg viewBox="0 0 108 96" width="100%" height="auto" aria-hidden="true"><circle cx="40" cy="34" r="22" fill="var(--dna-brand)"/><rect x="60" y="48" width="34" height="34" fill="var(--dna-accent)"/></svg></div><h2>Секция 01</h2><p>ломаная редакторская сетка Масштаб шрифта — major-third: h2 ar(--dna-type-base) * 1.563), база ar(--dna-type-base) * 1.000).</p><a class="btn">Действие</a></article><article class="card"><div class="ill"><svg viewBox="0 0 108 96" width="100%" height="auto" aria-hidden="true"><circle cx="40" cy="40" r="22" fill="var(--dna-brand)"/><rect x="60" y="52" width="34" height="34" fill="var(--dna-accent)"/></svg></div><h2>Секция 02</h2><p>ломаная редакторская сетка Масштаб шрифта — major-third: h2 ar(--dna-type-base) * 1.563), база ar(--dna-type-base) * 1.000).</p><a class="btn">Действие</a></article><article class="card"><div class="ill"><svg viewBox="0 0 108 96" width="100%" height="auto" aria-hidden="true"><circle cx="40" cy="46" r="22" fill="var(--dna-brand)"/><rect x="60" y="56" width="34" height="34" fill="var(--dna-accent)"/></svg></div><h2>Секция 03</h2><p>ломаная редакторская сетка Масштаб шрифта — major-third: h2 ar(--dna-type-base) * 1.563), база ar(--dna-type-base) * 1.000).</p><a class="btn">Действие</a></article>
+    </div>
+  </section>
+  <footer class="gene">
+    <span>seed: 2615285603</span><span>oklch L·C·H → токены примитивов и семантики</span>
+    <span>контраст ink/bg ≥ AA</span><span>tone 39° вне AI-диапазона 220–260° (B-05)</span>
+    <span>сгенерировано: scripts/shots/genome-specimens.mjs</span>
+  </footer>
+</div>
+</body></html>

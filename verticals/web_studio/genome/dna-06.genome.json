@@ -1,0 +1,130 @@
+{
+  "id": "dna-06",
+  "seed": 2615285603,
+  "createdAt": "deterministic-from-seed",
+  "hue": 39,
+  "harmony": "split-complement",
+  "accentHue": 249,
+  "chroma": 0.229,
+  "dark": false,
+  "typeRatio": "major-third",
+  "typeScale": 1.25,
+  "displayFace": "\"SF Mono\", Menlo, Consolas, monospace",
+  "monoStack": "\"SF Mono\", \"DejaVu Sans Mono\", Menlo, Consolas, monospace",
+  "bodyStack": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif",
+  "assets": {
+    "grid": {
+      "id": "grid-asym-editorial",
+      "name": "Asymmetric Editorial",
+      "mood_tags": [
+        "минималистичный",
+        "премиальный"
+      ],
+      "dimensions": {
+        "columns": "12",
+        "symmetry": "asymmetric",
+        "density": "low"
+      },
+      "best_for_industries": [
+        "мода",
+        "издательство"
+      ],
+      "note": "ломаная редакторская сетка"
+    },
+    "button": {
+      "id": "btn-outline-round",
+      "name": "Outline Round",
+      "mood_tags": [
+        "дружелюбный",
+        "игривый"
+      ],
+      "dimensions": {
+        "shape": "round",
+        "fill": "transparent",
+        "interaction": "fill-grow"
+      },
+      "best_for_industries": [
+        "образование",
+        "сервис"
+      ],
+      "note": "обводка заполняется на hover"
+    },
+    "icons": {
+      "id": "ico-outline-thin",
+      "name": "Outline Thin",
+      "mood_tags": [
+        "минималистичный",
+        "премиальный"
+      ],
+      "dimensions": {
+        "weight": "light",
+        "style": "outline"
+      },
+      "best_for_industries": [
+        "финансы",
+        "мода"
+      ],
+      "note": "волосная линия 1px"
+    },
+    "illustration": {
+      "id": "ill-geometric-flat",
+      "name": "Geometric Flat",
+      "mood_tags": [
+        "современный",
+        "технологичный"
+      ],
+      "dimensions": {
+        "technique": "flat",
+        "complexity": "low"
+      },
+      "best_for_industries": [
+        "saas",
+        "стартапы"
+      ],
+      "note": "плоская геометрия"
+    },
+    "animation": {
+      "id": "anim-spring-bounce",
+      "name": "Spring Bounce",
+      "mood_tags": [
+        "игривый",
+        "дружелюбный"
+      ],
+      "dimensions": {
+        "personality": "bouncy",
+        "intensity": "high"
+      },
+      "best_for_industries": [
+        "кафе",
+        "детские"
+      ],
+      "note": "пружинный отскок"
+    }
+  },
+  "tokens": {
+    "--dna-hue": "39",
+    "--dna-bg": "oklch(0.98 0.014 39)",
+    "--dna-panel": "oklch(0.95 0.011 39)",
+    "--dna-ink": "oklch(0.16 0.009 39)",
+    "--dna-brand": "oklch(0.50 0.206 39)",
+    "--dna-brand-soft": "color-mix(in oklch, var(--dna-brand) 14%, var(--dna-bg))",
+    "--dna-accent": "oklch(0.62 0.279 249)",
+    "--dna-on-accent": "oklch(0.99 0.01 249)",
+    "--dna-line": "color-mix(in oklch, var(--dna-ink) 18%, transparent)",
+    "--dna-muted": "color-mix(in oklch, var(--dna-ink) 58%, transparent)",
+    "--dna-grid-cols": "12",
+    "--dna-radius": "999px",
+    "--dna-motion-curve": "cubic-bezier(.34,1.56,.64,1)",
+    "--dna-motion-dur": "0.5s",
+    "--dna-type-base": "16px",
+    "--dna-type-ratio": "1.25"
+  },
+  "hex": {
+    "bg": "#fff7f3",
+    "panel": "#f7eeeb",
+    "ink": "#110c0a",
+    "brand": "#bb1200",
+    "accent": "#0081ff",
+    "onAccent": "#f7fdff"
+  }
+}

@@ -68,6 +68,8 @@ configs/           llm.yaml, sandbox_templates.yaml, device-matrix.yaml, referen
 scripts/           bootstrap-verticals, index_references, scrape_references, run-tests,
                    contract.mjs (CLI контракта), upgrade_skills.mjs (приёмы → исполнимая форма),
                    render_reference_screenshots.mjs + shots/ (снимки дизайнов из референсов),
+                   render_genome_gallery.mjs + shots/genome-*.mjs (новые ДНК-дизайны из
+                   Design Variance Engine → verticals/web_studio/genome/),
                    acceptance_test.sh, deploy.sh
 cli/               единый CLI (main.mjs) и поиск по архиву (references_cli.mjs)
 tests/             kernel, orchestrator, verticals, e2e + fixtures/slop-site (негативная фикстура)

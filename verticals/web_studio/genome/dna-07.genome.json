@@ -1,0 +1,130 @@
+{
+  "id": "dna-07",
+  "seed": 2598507984,
+  "createdAt": "deterministic-from-seed",
+  "hue": 44,
+  "harmony": "tetrad",
+  "accentHue": 314,
+  "chroma": 0.136,
+  "dark": true,
+  "typeRatio": "minor-third",
+  "typeScale": 1.2,
+  "displayFace": "Georgia, \"Times New Roman\", serif",
+  "monoStack": "\"SF Mono\", \"DejaVu Sans Mono\", Menlo, Consolas, monospace",
+  "bodyStack": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif",
+  "assets": {
+    "grid": {
+      "id": "grid-asym-editorial",
+      "name": "Asymmetric Editorial",
+      "mood_tags": [
+        "минималистичный",
+        "премиальный"
+      ],
+      "dimensions": {
+        "columns": "12",
+        "symmetry": "asymmetric",
+        "density": "low"
+      },
+      "best_for_industries": [
+        "мода",
+        "издательство"
+      ],
+      "note": "ломаная редакторская сетка"
+    },
+    "button": {
+      "id": "btn-soft-pill",
+      "name": "Soft Pill",
+      "mood_tags": [
+        "спокойный",
+        "дружелюбный"
+      ],
+      "dimensions": {
+        "shape": "round",
+        "fill": "solid",
+        "interaction": "lift"
+      },
+      "best_for_industries": [
+        "здоровье",
+        "wellness"
+      ],
+      "note": "мягкий подъём с тенью"
+    },
+    "icons": {
+      "id": "ico-handdrawn",
+      "name": "Handdrawn",
+      "mood_tags": [
+        "дружелюбный",
+        "игривый"
+      ],
+      "dimensions": {
+        "weight": "medium",
+        "style": "sketch"
+      },
+      "best_for_industries": [
+        "кафе",
+        "детские"
+      ],
+      "note": "рисованные от руки"
+    },
+    "illustration": {
+      "id": "ill-organic-handdrawn",
+      "name": "Organic Handdrawn",
+      "mood_tags": [
+        "дружелюбный",
+        "спокойный"
+      ],
+      "dimensions": {
+        "technique": "handdrawn",
+        "complexity": "medium"
+      },
+      "best_for_industries": [
+        "wellness",
+        "кафе"
+      ],
+      "note": "живые органичные формы"
+    },
+    "animation": {
+      "id": "anim-smooth-fade",
+      "name": "Smooth Fade",
+      "mood_tags": [
+        "спокойный",
+        "премиальный"
+      ],
+      "dimensions": {
+        "personality": "calm",
+        "intensity": "low"
+      },
+      "best_for_industries": [
+        "wellness",
+        "финансы"
+      ],
+      "note": "мягкое растворение"
+    }
+  },
+  "tokens": {
+    "--dna-hue": "44",
+    "--dna-bg": "oklch(0.17 0.008 44)",
+    "--dna-panel": "oklch(0.23 0.007 44)",
+    "--dna-ink": "oklch(0.97 0.005 44)",
+    "--dna-brand": "oklch(0.72 0.143 44)",
+    "--dna-brand-soft": "color-mix(in oklch, var(--dna-brand) 14%, var(--dna-bg))",
+    "--dna-accent": "oklch(0.80 0.186 314)",
+    "--dna-on-accent": "oklch(0.20 0.01 314)",
+    "--dna-line": "color-mix(in oklch, var(--dna-ink) 18%, transparent)",
+    "--dna-muted": "color-mix(in oklch, var(--dna-ink) 58%, transparent)",
+    "--dna-grid-cols": "12",
+    "--dna-radius": "999px",
+    "--dna-motion-curve": "cubic-bezier(.4,0,.2,1)",
+    "--dna-motion-dur": "0.7s",
+    "--dna-type-base": "16px",
+    "--dna-type-ratio": "1.2"
+  },
+  "hex": {
+    "bg": "#130e0d",
+    "panel": "#201c1a",
+    "ink": "#f8f4f2",
+    "brand": "#ed8455",
+    "accent": "#e895ff",
+    "onAccent": "#181519"
+  }
+}

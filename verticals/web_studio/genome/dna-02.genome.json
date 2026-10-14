@@ -1,0 +1,130 @@
+{
+  "id": "dna-02",
+  "seed": 2682396079,
+  "createdAt": "deterministic-from-seed",
+  "hue": 43,
+  "harmony": "split-complement",
+  "accentHue": 253,
+  "chroma": 0.158,
+  "dark": false,
+  "typeRatio": "major-third",
+  "typeScale": 1.25,
+  "displayFace": "\"Arial Narrow\", \"Liberation Sans Narrow\", Impact, sans-serif",
+  "monoStack": "\"SF Mono\", \"DejaVu Sans Mono\", Menlo, Consolas, monospace",
+  "bodyStack": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif",
+  "assets": {
+    "grid": {
+      "id": "grid-odd-7",
+      "name": "Odd 7-col",
+      "mood_tags": [
+        "дерзкий",
+        "технологичный"
+      ],
+      "dimensions": {
+        "columns": "7",
+        "symmetry": "asymmetric",
+        "density": "high"
+      },
+      "best_for_industries": [
+        "медиа",
+        "стартапы"
+      ],
+      "note": "нечётные колонки — нестандартный ритм"
+    },
+    "button": {
+      "id": "btn-ghost-underline",
+      "name": "Ghost Underline",
+      "mood_tags": [
+        "минималистичный",
+        "премиальный"
+      ],
+      "dimensions": {
+        "shape": "underline",
+        "fill": "transparent",
+        "interaction": "line-grow"
+      },
+      "best_for_industries": [
+        "мода",
+        "архитектура",
+        "издательство"
+      ],
+      "note": "линия растёт под текстом"
+    },
+    "icons": {
+      "id": "ico-outline-thin",
+      "name": "Outline Thin",
+      "mood_tags": [
+        "минималистичный",
+        "премиальный"
+      ],
+      "dimensions": {
+        "weight": "light",
+        "style": "outline"
+      },
+      "best_for_industries": [
+        "финансы",
+        "мода"
+      ],
+      "note": "волосная линия 1px"
+    },
+    "illustration": {
+      "id": "ill-line-engraving",
+      "name": "Line Engraving",
+      "mood_tags": [
+        "традиционный",
+        "премиальный"
+      ],
+      "dimensions": {
+        "technique": "line",
+        "complexity": "medium"
+      },
+      "best_for_industries": [
+        "издательство",
+        "финансы"
+      ],
+      "note": "гравюрная штриховка"
+    },
+    "animation": {
+      "id": "anim-heavy-drag",
+      "name": "Heavy Drag",
+      "mood_tags": [
+        "дерзкий"
+      ],
+      "dimensions": {
+        "personality": "heavy",
+        "intensity": "high"
+      },
+      "best_for_industries": [
+        "медиа",
+        "ивенты"
+      ],
+      "note": "тяжёлый ход с инерцией"
+    }
+  },
+  "tokens": {
+    "--dna-hue": "43",
+    "--dna-bg": "oklch(0.98 0.009 43)",
+    "--dna-panel": "oklch(0.95 0.008 43)",
+    "--dna-ink": "oklch(0.16 0.006 43)",
+    "--dna-brand": "oklch(0.50 0.142 43)",
+    "--dna-brand-soft": "color-mix(in oklch, var(--dna-brand) 14%, var(--dna-bg))",
+    "--dna-accent": "oklch(0.62 0.208 253)",
+    "--dna-on-accent": "oklch(0.99 0.01 253)",
+    "--dna-line": "color-mix(in oklch, var(--dna-ink) 18%, transparent)",
+    "--dna-muted": "color-mix(in oklch, var(--dna-ink) 58%, transparent)",
+    "--dna-grid-cols": "7",
+    "--dna-radius": "4px",
+    "--dna-motion-curve": "cubic-bezier(.7,0,.3,1)",
+    "--dna-motion-dur": "0.9s",
+    "--dna-type-base": "16px",
+    "--dna-type-ratio": "1.25"
+  },
+  "hex": {
+    "bg": "#fff8f5",
+    "panel": "#f5efec",
+    "ink": "#100c0b",
+    "brand": "#a2400b",
+    "accent": "#0084fe",
+    "onAccent": "#f7fcff"
+  }
+}

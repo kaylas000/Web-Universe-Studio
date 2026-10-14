@@ -1,0 +1,130 @@
+{
+  "id": "dna-05",
+  "seed": 2632063222,
+  "createdAt": "deterministic-from-seed",
+  "hue": 143,
+  "harmony": "analogous",
+  "accentHue": 119,
+  "chroma": 0.167,
+  "dark": false,
+  "typeRatio": "major-third",
+  "typeScale": 1.25,
+  "displayFace": "\"SF Mono\", Menlo, Consolas, monospace",
+  "monoStack": "\"SF Mono\", \"DejaVu Sans Mono\", Menlo, Consolas, monospace",
+  "bodyStack": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif",
+  "assets": {
+    "grid": {
+      "id": "grid-odd-7",
+      "name": "Odd 7-col",
+      "mood_tags": [
+        "дерзкий",
+        "технологичный"
+      ],
+      "dimensions": {
+        "columns": "7",
+        "symmetry": "asymmetric",
+        "density": "high"
+      },
+      "best_for_industries": [
+        "медиа",
+        "стартапы"
+      ],
+      "note": "нечётные колонки — нестандартный ритм"
+    },
+    "button": {
+      "id": "btn-solid-sharp",
+      "name": "Solid Sharp",
+      "mood_tags": [
+        "дерзкий",
+        "технологичный"
+      ],
+      "dimensions": {
+        "shape": "sharp",
+        "fill": "solid",
+        "interaction": "offset-shadow"
+      },
+      "best_for_industries": [
+        "индустрия",
+        "строительство"
+      ],
+      "note": "жёсткая тень-смещение на hover"
+    },
+    "icons": {
+      "id": "ico-duotone-warm",
+      "name": "Duotone Warm",
+      "mood_tags": [
+        "дружелюбный",
+        "игривый"
+      ],
+      "dimensions": {
+        "weight": "medium",
+        "style": "duotone"
+      },
+      "best_for_industries": [
+        "образование",
+        "сервис"
+      ],
+      "note": "два тона, тёплые"
+    },
+    "illustration": {
+      "id": "ill-geometric-flat",
+      "name": "Geometric Flat",
+      "mood_tags": [
+        "современный",
+        "технологичный"
+      ],
+      "dimensions": {
+        "technique": "flat",
+        "complexity": "low"
+      },
+      "best_for_industries": [
+        "saas",
+        "стартапы"
+      ],
+      "note": "плоская геометрия"
+    },
+    "animation": {
+      "id": "anim-precise-snap",
+      "name": "Precise Snap",
+      "mood_tags": [
+        "технологичный",
+        "современный"
+      ],
+      "dimensions": {
+        "personality": "precise",
+        "intensity": "medium"
+      },
+      "best_for_industries": [
+        "saas",
+        "стартапы"
+      ],
+      "note": "точный щелчок"
+    }
+  },
+  "tokens": {
+    "--dna-hue": "143",
+    "--dna-bg": "oklch(0.98 0.010 143)",
+    "--dna-panel": "oklch(0.95 0.008 143)",
+    "--dna-ink": "oklch(0.16 0.007 143)",
+    "--dna-brand": "oklch(0.50 0.150 143)",
+    "--dna-brand-soft": "color-mix(in oklch, var(--dna-brand) 14%, var(--dna-bg))",
+    "--dna-accent": "oklch(0.62 0.217 119)",
+    "--dna-on-accent": "oklch(0.99 0.01 119)",
+    "--dna-line": "color-mix(in oklch, var(--dna-ink) 18%, transparent)",
+    "--dna-muted": "color-mix(in oklch, var(--dna-ink) 58%, transparent)",
+    "--dna-grid-cols": "7",
+    "--dna-radius": "0px",
+    "--dna-motion-curve": "cubic-bezier(0,0,.2,1)",
+    "--dna-motion-dur": "0.25s",
+    "--dna-type-base": "16px",
+    "--dna-type-ratio": "1.25"
+  },
+  "hex": {
+    "bg": "#f6fcf6",
+    "panel": "#edf2ed",
+    "ink": "#0c0e0b",
+    "brand": "#1d771d",
+    "accent": "#7b9400",
+    "onAccent": "#fbfdf5"
+  }
+}
